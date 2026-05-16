@@ -1,0 +1,11 @@
+# Robots.txt para Imobit LeadFlow
+# Permitir todos os bots de busca
+
+User-agent: *
+Allow: /
+
+# Bloquear apenas as áreas administrativas
+Disallow: /admin/
+
+# Localização do Sitemap
+Sitemap: https://imobitc.com/sitemap.xml
